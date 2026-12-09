@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "status": "proposed_pending_academic_review",
+  "total_marks": 100,
+  "criteria": [
+    {
+      "id": "problem",
+      "title": "Engineering problem understanding",
+      "marks": 20,
+      "bands": [
+        {
+          "name": "Beginning",
+          "min_marks": 0,
+          "max_marks": 5,
+          "descriptor": "Problem or required quantities are unclear; little connection to a physical situation."
+        },
+        {
+          "name": "Developing",
+          "min_marks": 6,
+          "max_marks": 10,
+          "descriptor": "Identifies the task but omits important inputs, outputs or industrial context."
+        },
+        {
+          "name": "Proficient",
+          "min_marks": 11,
+          "max_marks": 15,
+          "descriptor": "Defines a relevant question, quantities and intended use with minor omissions."
+        },
+        {
+          "name": "Independent",
+          "min_marks": 16,
+          "max_marks": 20,
+          "descriptor": "Frames the problem precisely, justifies scope and explains how the result informs an engineering decision."
+        }
+      ]
+    },
+    {
+      "id": "model",
+      "title": "Mathematical modelling and assumptions",
+      "marks": 20,
+      "bands": [
+        {
+          "name": "Beginning",
+          "min_marks": 0,
+          "max_marks": 5,
+          "descriptor": "Equations, units or assumptions are absent or materially wrong."
+        },
+        {
+          "name": "Developing",
+          "min_marks": 6,
+          "max_marks": 10,
+          "descriptor": "Uses a partly appropriate model but needs help with units, input domain or assumptions."
+        },
+        {
+          "name": "Proficient",
+          "min_marks": 11,
+          "max_marks": 15,
+          "descriptor": "Uses appropriate equations, consistent units and stated assumptions with minor gaps."
+        },
+        {
+          "name": "Independent",
+          "min_marks": 16,
+          "max_marks": 20,
+          "descriptor": "Justifies the model, property sources and conditions; checks dimensional consistency and explains where assumptions fail."
+        }
+      ]
+    },
+    {
+      "id": "implementation",
+      "title": "Python implementation",
+      "marks": 25,
+      "bands": [
+        {
+          "name": "Beginning",
+          "min_marks": 0,
+          "max_marks": 6,
+          "descriptor": "Code cannot reproduce the stated calculation or the learner cannot explain its purpose."
+        },
+        {
+          "name": "Developing",
+          "min_marks": 7,
+          "max_marks": 12,
+          "descriptor": "Produces part of the calculation but has brittle logic or unexplained copied steps."
+        },
+        {
+          "name": "Proficient",
+          "min_marks": 13,
+          "max_marks": 19,
+          "descriptor": "Readable code reproduces the main result with level-appropriate input handling and explanations."
+        },
+        {
+          "name": "Independent",
+          "min_marks": 20,
+          "max_marks": 25,
+          "descriptor": "Produces reproducible, clearly explained code; predicts changed-input behaviour and handles relevant cases without needless complexity."
+        }
+      ]
+    },
+    {
+      "id": "validation",
+      "title": "Validation and interpretation",
+      "marks": 20,
+      "bands": [
+        {
+          "name": "Beginning",
+          "min_marks": 0,
+          "max_marks": 5,
+          "descriptor": "Treats execution as proof; no independent check or physical interpretation."
+        },
+        {
+          "name": "Developing",
+          "min_marks": 6,
+          "max_marks": 10,
+          "descriptor": "Provides a partial check but misses units, limits, discrepancies or physical meaning."
+        },
+        {
+          "name": "Proficient",
+          "min_marks": 11,
+          "max_marks": 15,
+          "descriptor": "Uses a valid independent reference and explains key trends and limitations."
+        },
+        {
+          "name": "Independent",
+          "min_marks": 16,
+          "max_marks": 20,
+          "descriptor": "Combines independent, boundary and plausibility checks; explains discrepancies, uncertainty and justified limits of the conclusion."
+        }
+      ]
+    },
+    {
+      "id": "documentation",
+      "title": "Documentation and reflection",
+      "marks": 15,
+      "bands": [
+        {
+          "name": "Beginning",
+          "min_marks": 0,
+          "max_marks": 3,
+          "descriptor": "Missing instructions, sources or reflection prevents review."
+        },
+        {
+          "name": "Developing",
+          "min_marks": 4,
+          "max_marks": 7,
+          "descriptor": "Basic report exists but reproduction, contributions or assistance disclosure is incomplete."
+        },
+        {
+          "name": "Proficient",
+          "min_marks": 8,
+          "max_marks": 11,
+          "descriptor": "Clear report includes run steps, sources, contributions, significant AI help and meaningful reflection."
+        },
+        {
+          "name": "Independent",
+          "min_marks": 12,
+          "max_marks": 15,
+          "descriptor": "Concise, reproducible documentation explains revisions, independent checks, assistance, limitations and specific next learning goals."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "readiness_states": [
+    "planned",
+    "in_development",
+    "pilot_ready",
+    "published"
+  ],
+  "difficulties": [
+    "beginner",
+    "intermediate"
+  ],
+  "common_required_fields": [
+    "id",
+    "title",
+    "description",
+    "learning_outcomes",
+    "difficulty",
+    "prerequisites",
+    "prerequisite_knowledge",
+    "domains",
+    "python_competencies",
+    "estimated_minutes",
+    "industrial_relevance",
+    "status",
+    "content_refs",
+    "reviews"
+  ],
+  "project_required_fields": [
+    "level_id",
+    "model_project"
+  ],
+  "required_content_roles": {
+    "level": [
+      "guide",
+      "theory",
+      "activities",
+      "expected_outputs",
+      "validation",
+      "download"
+    ],
+    "project": [
+      "brief",
+      "theory",
+      "starter",
+      "solution",
+      "activities",
+      "expected_outputs",
+      "validation",
+      "documentation"
+    ]
+  },
+  "template_sections": {
+    "templates/lesson.md": [
+      "Lesson identification",
+      "Learning objectives",
+      "Prerequisites",
+      "Estimated duration",
+      "Engineering problem",
+      "Industrial relevance",
+      "Engineering theory",
+      "Equations, assumptions and units",
+      "Python concepts",
+      "Manual calculation",
+      "Minimal worked implementation",
+      "Guided practice",
+      "Expected output",
+      "Independent validation",
+      "Common programming errors",
+      "Independent learning challenge",
+      "Self-assessment questions",
+      "Engineering interpretation",
+      "Reflection",
+      "Optional extension",
+      "References and downloadable resources"
+    ],
+    "templates/project.md": [
+      "Project identification and metadata",
+      "Problem statement",
+      "Industrial relevance",
+      "Learning outcomes",
+      "Engineering assumptions",
+      "Governing equations",
+      "Input and output requirements",
+      "Dataset information",
+      "Manual calculation or reference solution",
+      "Starter code specification",
+      "Guided development milestones",
+      "Expected outputs",
+      "Independent challenge",
+      "Validation criteria",
+      "Engineering interpretation",
+      "Submission requirements",
+      "Evaluation rubric",
+      "AI-assistance disclosure",
+      "Optional extensions",
+      "References and downloadable resources"
+    ]
+  },
+  "ready_section_templates": {
+    "level": {
+      "role": "guide",
+      "template": "templates/lesson.md"
+    },
+    "project": {
+      "role": "brief",
+      "template": "templates/project.md"
+    }
+  },
+  "code_roles": {
+    "level": [
+      "download"
+    ],
+    "project": [
+      "starter",
+      "solution"
+    ]
+  },
+  "ready_required_reviews": [
+    "engineering"
+  ],
+  "published_additional_reviews": [
+    "educational"
+  ],
+  "review_required_fields": [
+    "reviewer_role",
+    "date",
+    "evidence"
+  ],
+  "unresolved_markers": [
+    "TODO",
+    "TBD",
+    "[replace",
+    "{{",
+    "<insert",
+    "authoring prompt"
+  ]
+}

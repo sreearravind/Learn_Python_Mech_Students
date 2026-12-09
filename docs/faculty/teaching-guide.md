@@ -24,7 +24,7 @@ Use short equation/unit questions, code-output predictions, error identification
 
 Check the physical domain, SI conversions, sign convention, source and condition of property values, synthetic/experimental labels and limits of the model. Check readable names, current-level constructs, reproducible input paths and appropriate invalid-input handling. In Level 0 it is enough to explain a bad input; implement exception handling at Level 2. Require independent reference cases, not only tests duplicating the implementation.
 
-For each project confirm the student can explain the equation and code, predict an input change, validate independently, state assumptions/limitations and disclose significant AI assistance. Follow the proposed rubric when its Segment 2C files are added; faculty moderation and institutional approval remain separate.
+For each project confirm the student can explain the equation and code, predict an input change, validate independently, state assumptions/limitations and disclose significant AI assistance. Follow the [proposed rubric](assessment.md); faculty moderation and institutional approval remain separate.
 
 ## Pilot and readiness review
 

@@ -1,10 +1,5 @@
-# Problem statement index
+# Project directions
 
-Instructors can add a problem statement, input parameters (including units),
-and expected outputs for each track below.
+The former Track A/B/C placeholders are superseded by the [canonical 24-project catalogue](../curriculum/projects.json). All entries are planned; full project briefs will be implemented progressively after the foundation and website checkpoints.
 
-| Track | Problem statement | Input parameters | Expected outputs |
-| --- | --- | --- | --- |
-| Track A | To be added | To be added | To be added |
-| Track B | To be added | To be added | To be added |
-| Track C | To be added | To be added | To be added |
+Faculty authors should use the [project template](../templates/project.md) and [readiness rules](../docs/development/content-readiness.md). The first model projects are P00, P01 and P06. Existing generic utilities and the notebook remain in their original locations.

@@ -1,32 +1,5 @@
-# Team submission template
+# Team submission template moved
 
-**Team:**  
-**Project / track:**  
-**Date:**
+Use the maintained [team report template](../../templates/submission/team-report.md), or the [individual report template](../../templates/submission/individual-report.md).
 
-## Problem Statement
-
-Describe the engineering problem, objectives, inputs, and expected outputs.
-
-## Assumptions & Governing Equations
-
-List assumptions and governing equations, define variables and units, and cite
-relevant sources.
-
-## Methodology & Python Workflow
-
-Explain the experimental or numerical procedure, data sources, preprocessing,
-and how to reproduce the Python analysis.
-
-## Results & Visualizations
-
-Present key results with units, labeled figures, and interpretation.
-
-## Validation/Discussion
-
-Compare results with theory, reference data, or independent calculations.
-Discuss uncertainty, limitations, and possible improvements.
-
-## Team Member Contributions
-
-Identify each member's contributions to the project.
+See [student submission guidance](../../docs/student/submissions.md) and the [proposed assessment framework](../../docs/faculty/assessment.md). This path remains as a navigation pointer for earlier instructions. No student identifiers or marks should be uploaded here.
