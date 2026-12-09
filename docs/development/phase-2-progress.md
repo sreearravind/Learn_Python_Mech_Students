@@ -5,7 +5,7 @@ Baseline: 15279f93a6a78372cbdb7b84bb4f27ea08ff8315. Development branch: developm
 | Segment | State | Evidence / next work |
 |---|---|---|
 | 2A Architecture and curriculum | Complete | Architecture, seven levels, 24 planned projects, readiness definitions |
-| 2B Documentation and onboarding | Pending | README, student guides, faculty guidance, roadmap and changelog |
+| 2B Documentation and onboarding | Complete | Student-first README, onboarding/support guides, faculty teaching/pilot guidance, roadmap and changelog |
 | 2C Teaching and assessment | Pending | Templates, rubric, submissions and contribution guide |
 | 2D Dependencies and CI | Pending | Dependency groups, validators, tests, CI and draft PR |
 
