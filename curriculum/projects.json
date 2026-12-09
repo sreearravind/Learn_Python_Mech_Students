@@ -1,0 +1,823 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "id": "P00",
+      "level_id": "L0",
+      "title": "Engineering unit converter",
+      "description": "Convert selected length, force and rotational-speed values to explicit target units.",
+      "learning_outcomes": [
+        "Explain each conversion factor",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L0"
+      ],
+      "prerequisite_knowledge": [
+        "Arithmetic"
+      ],
+      "domains": [
+        "general engineering"
+      ],
+      "python_competencies": [
+        "variables",
+        "arithmetic",
+        "print"
+      ],
+      "estimated_minutes": {
+        "min": 45,
+        "max": 60
+      },
+      "industrial_relevance": "Drawing and supplier units must be reconciled before calculations.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": true
+    },
+    {
+      "id": "P01",
+      "level_id": "L1",
+      "title": "Axial stress and strain",
+      "description": "Calculate engineering axial stress and strain from force, original area, extension and original length.",
+      "learning_outcomes": [
+        "Distinguish stress, strain and material strength",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L1",
+        "P00"
+      ],
+      "prerequisite_knowledge": [
+        "Force, area and gauge length"
+      ],
+      "domains": [
+        "mechanics"
+      ],
+      "python_competencies": [
+        "numeric input",
+        "expressions",
+        "functions"
+      ],
+      "estimated_minutes": {
+        "min": 60,
+        "max": 120
+      },
+      "industrial_relevance": "Mechanical testing uses original dimensions to calculate engineering stress and strain.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": true
+    },
+    {
+      "id": "P02",
+      "level_id": "L1",
+      "title": "Yield-based factor-of-safety checker",
+      "description": "Compare an axial stress with a supplied yield strength under a stated simplified static criterion.",
+      "learning_outcomes": [
+        "Explain why the check does not cover fatigue or buckling",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L1",
+        "P01"
+      ],
+      "prerequisite_knowledge": [
+        "Supplied yield strength"
+      ],
+      "domains": [
+        "machine design"
+      ],
+      "python_competencies": [
+        "conditions",
+        "Boolean logic"
+      ],
+      "estimated_minutes": {
+        "min": 60,
+        "max": 60
+      },
+      "industrial_relevance": "Preliminary component checks compare operating stress with a relevant strength criterion.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P03",
+      "level_id": "L1",
+      "title": "Component mass estimator",
+      "description": "Estimate the mass of a simple solid component from geometry and a documented density.",
+      "learning_outcomes": [
+        "Check volume units before multiplying by density",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L1",
+        "P00"
+      ],
+      "prerequisite_knowledge": [
+        "Volume and supplied density"
+      ],
+      "domains": [
+        "materials"
+      ],
+      "python_competencies": [
+        "geometry",
+        "functions"
+      ],
+      "estimated_minutes": {
+        "min": 60,
+        "max": 60
+      },
+      "industrial_relevance": "Mass estimates support handling, material usage and early design comparisons.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P04",
+      "level_id": "L1",
+      "title": "Free thermal expansion",
+      "description": "Predict free linear expansion with a supplied constant expansion coefficient over a stated temperature interval.",
+      "learning_outcomes": [
+        "Distinguish free expansion from constrained thermal stress",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L1",
+        "P00"
+      ],
+      "prerequisite_knowledge": [
+        "Temperature difference"
+      ],
+      "domains": [
+        "thermal engineering"
+      ],
+      "python_competencies": [
+        "functions",
+        "formatted output"
+      ],
+      "estimated_minutes": {
+        "min": 60,
+        "max": 60
+      },
+      "industrial_relevance": "Clearance planning considers dimensional changes with temperature.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P05",
+      "level_id": "L2",
+      "title": "Repeated load-case table",
+      "description": "Tabulate axial stress for a list of load cases using one geometry.",
+      "learning_outcomes": [
+        "Check a table entry by hand and explain the trend",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L2",
+        "P01"
+      ],
+      "prerequisite_knowledge": [
+        "Axial loading"
+      ],
+      "domains": [
+        "mechanics"
+      ],
+      "python_competencies": [
+        "lists",
+        "loops"
+      ],
+      "estimated_minutes": {
+        "min": 60,
+        "max": 120
+      },
+      "industrial_relevance": "Design reviews compare component responses across operating loads.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P06",
+      "level_id": "L2",
+      "title": "Simply supported beam reactions",
+      "description": "Find ideal support reactions for one static point load between simple supports, ignoring self-weight.",
+      "learning_outcomes": [
+        "Verify force and moment balance and limiting cases",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L2"
+      ],
+      "prerequisite_knowledge": [
+        "Static equilibrium"
+      ],
+      "domains": [
+        "mechanics"
+      ],
+      "python_competencies": [
+        "functions",
+        "validation",
+        "iteration"
+      ],
+      "estimated_minutes": {
+        "min": 120,
+        "max": 180
+      },
+      "industrial_relevance": "Fixture and support analysis begins with a justified free-body model.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": true
+    },
+    {
+      "id": "P07",
+      "level_id": "L2",
+      "title": "Shaft power and torque",
+      "description": "Relate shaft power, speed and torque for supplied steady operating points.",
+      "learning_outcomes": [
+        "Convert rpm to rad/s and handle zero speed explicitly",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L2",
+        "P00"
+      ],
+      "prerequisite_knowledge": [
+        "Rotational speed"
+      ],
+      "domains": [
+        "machine design"
+      ],
+      "python_competencies": [
+        "dictionaries",
+        "loops",
+        "validation"
+      ],
+      "estimated_minutes": {
+        "min": 60,
+        "max": 120
+      },
+      "industrial_relevance": "Drive and motor selection uses power-speed-torque relationships.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P08",
+      "level_id": "L2",
+      "title": "Machining time estimator",
+      "description": "Estimate cutting time from stated feed and travel assumptions, separating cutting from setup time.",
+      "learning_outcomes": [
+        "Explain which production delays the model excludes",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L2"
+      ],
+      "prerequisite_knowledge": [
+        "Feed, speed and travel length"
+      ],
+      "domains": [
+        "manufacturing"
+      ],
+      "python_competencies": [
+        "functions",
+        "conditionals"
+      ],
+      "estimated_minutes": {
+        "min": 60,
+        "max": 120
+      },
+      "industrial_relevance": "Process planning uses transparent cycle-time estimates.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P09",
+      "level_id": "L3",
+      "title": "Hardness measurement summary",
+      "description": "Summarise repeated measurements from one stated hardness scale without mixing scales.",
+      "learning_outcomes": [
+        "Explain spread and flag values for investigation",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L3"
+      ],
+      "prerequisite_knowledge": [
+        "Repeated measurements"
+      ],
+      "domains": [
+        "materials"
+      ],
+      "python_competencies": [
+        "NumPy",
+        "mean",
+        "sample spread"
+      ],
+      "estimated_minutes": {
+        "min": 120,
+        "max": 120
+      },
+      "industrial_relevance": "Materials laboratories review repeatability before reporting hardness.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P10",
+      "level_id": "L3",
+      "title": "Dimensional inspection report",
+      "description": "Classify documented dimensions against explicit inclusive tolerance limits.",
+      "learning_outcomes": [
+        "Separate out-of-tolerance measurements from missing data",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L3"
+      ],
+      "prerequisite_knowledge": [
+        "Tolerance limits"
+      ],
+      "domains": [
+        "quality assurance"
+      ],
+      "python_competencies": [
+        "CSV",
+        "pandas",
+        "filtering"
+      ],
+      "estimated_minutes": {
+        "min": 120,
+        "max": 180
+      },
+      "industrial_relevance": "QA teams summarise inspection evidence for manufacturing review.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P11",
+      "level_id": "L3",
+      "title": "Tensile data cleaner",
+      "description": "Inspect tensile measurements, preserve raw values and document any cleaning rule.",
+      "learning_outcomes": [
+        "Avoid silently deleting physically important observations",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L3",
+        "P01"
+      ],
+      "prerequisite_knowledge": [
+        "CSV columns and tensile quantities"
+      ],
+      "domains": [
+        "mechanical testing"
+      ],
+      "python_competencies": [
+        "missing values",
+        "unit conversion"
+      ],
+      "estimated_minutes": {
+        "min": 120,
+        "max": 180
+      },
+      "industrial_relevance": "Test-data preparation requires traceability between raw and processed measurements.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P12",
+      "level_id": "L4",
+      "title": "Stress–strain plot",
+      "description": "Plot engineering stress against strain with labelled axes and documented specimen dimensions.",
+      "learning_outcomes": [
+        "Describe the curve without inferring unsupported properties",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "L4",
+        "P11"
+      ],
+      "prerequisite_knowledge": [
+        "Engineering stress and strain"
+      ],
+      "domains": [
+        "mechanical testing"
+      ],
+      "python_competencies": [
+        "line plots",
+        "scatter plots",
+        "labels"
+      ],
+      "estimated_minutes": {
+        "min": 120,
+        "max": 120
+      },
+      "industrial_relevance": "Test engineers use stress–strain curves to communicate material response.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P13",
+      "level_id": "L4",
+      "title": "Cooling-curve comparison",
+      "description": "Compare supplied temperature histories on consistent time and temperature scales.",
+      "learning_outcomes": [
+        "Identify trends without assigning unmeasured phase transformations",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L4"
+      ],
+      "prerequisite_knowledge": [
+        "Temperature and time"
+      ],
+      "domains": [
+        "thermal engineering"
+      ],
+      "python_competencies": [
+        "multiple curves",
+        "annotations"
+      ],
+      "estimated_minutes": {
+        "min": 60,
+        "max": 120
+      },
+      "industrial_relevance": "Thermal process monitoring compares measured histories and operating conditions.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P14",
+      "level_id": "L4",
+      "title": "Load–deflection comparison",
+      "description": "Compare measured or clearly synthetic load–deflection series and discuss apparent stiffness.",
+      "learning_outcomes": [
+        "Separate measurement scatter from physical trends",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L4"
+      ],
+      "prerequisite_knowledge": [
+        "Stiffness"
+      ],
+      "domains": [
+        "mechanics"
+      ],
+      "python_competencies": [
+        "scatter",
+        "legends",
+        "scale choice"
+      ],
+      "estimated_minutes": {
+        "min": 60,
+        "max": 120
+      },
+      "industrial_relevance": "Mechanical tests use load–deflection plots to compare structural responses.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P15",
+      "level_id": "L4",
+      "title": "Temperature-cycle visualiser",
+      "description": "Plot a documented temperature cycle and annotate heating, dwell and cooling intervals.",
+      "learning_outcomes": [
+        "Keep time units consistent and identify sampling limitations",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L4"
+      ],
+      "prerequisite_knowledge": [
+        "Time units"
+      ],
+      "domains": [
+        "thermal engineering"
+      ],
+      "python_competencies": [
+        "time-series plotting"
+      ],
+      "estimated_minutes": {
+        "min": 60,
+        "max": 120
+      },
+      "industrial_relevance": "Heat-treatment and reliability teams inspect temperature-time records.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P16",
+      "level_id": "L5",
+      "title": "Work from load–displacement",
+      "description": "Integrate force with respect to displacement in supplied acquisition order.",
+      "learning_outcomes": [
+        "Check energy units and the sign convention",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "L5",
+        "P14"
+      ],
+      "prerequisite_knowledge": [
+        "Work and energy"
+      ],
+      "domains": [
+        "mechanics"
+      ],
+      "python_competencies": [
+        "trapezoidal integration"
+      ],
+      "estimated_minutes": {
+        "min": 120,
+        "max": 180
+      },
+      "industrial_relevance": "Mechanical testing uses force-displacement work while distinguishing it from stress-strain energy density.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P17",
+      "level_id": "L5",
+      "title": "Cooling-rate estimation",
+      "description": "Estimate temperature change rates from a sampled cooling record.",
+      "learning_outcomes": [
+        "Compare finite differences and explain noise sensitivity",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "L5",
+        "P13"
+      ],
+      "prerequisite_knowledge": [
+        "Slopes"
+      ],
+      "domains": [
+        "thermal engineering"
+      ],
+      "python_competencies": [
+        "finite differences",
+        "noise checks"
+      ],
+      "estimated_minutes": {
+        "min": 120,
+        "max": 180
+      },
+      "industrial_relevance": "Thermal process studies examine rates as well as absolute temperature.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P18",
+      "level_id": "L5",
+      "title": "Pump operating point",
+      "description": "Estimate the intersection of supplied pump and system curves within their data range.",
+      "learning_outcomes": [
+        "Check interpolation bounds and residual head difference",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "L5"
+      ],
+      "prerequisite_knowledge": [
+        "Head, flow and system curves"
+      ],
+      "domains": [
+        "fluid mechanics"
+      ],
+      "python_competencies": [
+        "interpolation",
+        "grid search"
+      ],
+      "estimated_minutes": {
+        "min": 180,
+        "max": 180
+      },
+      "industrial_relevance": "Pump selection compares pump capability with system resistance.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P19",
+      "level_id": "L5",
+      "title": "Steady wall heat-loss estimator",
+      "description": "Estimate heat conduction through a plane wall with explicitly supplied properties and boundaries.",
+      "learning_outcomes": [
+        "Explain the effects of thickness and property uncertainty",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "L5"
+      ],
+      "prerequisite_knowledge": [
+        "One-dimensional steady conduction"
+      ],
+      "domains": [
+        "thermal engineering"
+      ],
+      "python_competencies": [
+        "parameter sweep",
+        "uncertainty"
+      ],
+      "estimated_minutes": {
+        "min": 120,
+        "max": 180
+      },
+      "industrial_relevance": "Thermal estimates support preliminary insulation comparisons.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P20",
+      "level_id": "L5",
+      "title": "Introductory S–N life interpolation",
+      "description": "Interpolate a teaching S–N dataset within a stated stress ratio, material condition and measured range.",
+      "learning_outcomes": [
+        "Keep run-outs separate from failures and avoid extrapolation",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "L5"
+      ],
+      "prerequisite_knowledge": [
+        "Fatigue terminology and stress ratio"
+      ],
+      "domains": [
+        "fatigue"
+      ],
+      "python_competencies": [
+        "log scales",
+        "curve fitting",
+        "interpolation"
+      ],
+      "estimated_minutes": {
+        "min": 180,
+        "max": 240
+      },
+      "industrial_relevance": "Fatigue data interpretation supports reliability studies but simple teaching fits are not design allowables.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P21",
+      "level_id": "L5",
+      "title": "Material shortlist by stated criteria",
+      "description": "Filter documented candidate properties against explicit constraints and compare a stated ranking rule.",
+      "learning_outcomes": [
+        "Test sensitivity to weights and distinguish feasibility from ranking",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "L5",
+        "P10"
+      ],
+      "prerequisite_knowledge": [
+        "Property sources and selection constraints"
+      ],
+      "domains": [
+        "materials"
+      ],
+      "python_competencies": [
+        "filtering",
+        "normalisation",
+        "sensitivity"
+      ],
+      "estimated_minutes": {
+        "min": 180,
+        "max": 180
+      },
+      "industrial_relevance": "Material selection combines traceable data with application-specific criteria.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P22",
+      "level_id": "L6",
+      "title": "Manufacturing inspection capstone",
+      "description": "Build a reproducible inspection summary with documented inputs, cleaning, classification and reporting.",
+      "learning_outcomes": [
+        "Defend the treatment of missing data and boundary measurements",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "L6",
+        "P10"
+      ],
+      "prerequisite_knowledge": [
+        "Inspection limits and measurement uncertainty"
+      ],
+      "domains": [
+        "quality assurance"
+      ],
+      "python_competencies": [
+        "data pipeline",
+        "validation",
+        "technical reporting"
+      ],
+      "estimated_minutes": {
+        "min": 480,
+        "max": 720
+      },
+      "industrial_relevance": "Manufacturing review needs repeatable analysis and traceable inspection decisions.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    },
+    {
+      "id": "P23",
+      "level_id": "L6",
+      "title": "Mechanical test analysis capstone",
+      "description": "Combine tensile/test data preparation, calculations, plotting and an independent validation plan.",
+      "learning_outcomes": [
+        "Explain each model limitation and reproduce the report from its inputs",
+        "Validate the result and document assumptions and units"
+      ],
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "L6",
+        "P11",
+        "P12",
+        "P16"
+      ],
+      "prerequisite_knowledge": [
+        "Relevant mechanical test model"
+      ],
+      "domains": [
+        "mechanical testing"
+      ],
+      "python_competencies": [
+        "data validation",
+        "curve fitting",
+        "plots",
+        "technical reporting"
+      ],
+      "estimated_minutes": {
+        "min": 480,
+        "max": 720
+      },
+      "industrial_relevance": "Laboratory reporting connects raw records to defensible engineering conclusions.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {},
+      "model_project": false
+    }
+  ]
+}

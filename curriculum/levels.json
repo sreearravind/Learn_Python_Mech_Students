@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "levels": [
+    {
+      "id": "L0",
+      "title": "Getting Started",
+      "description": "Run a small calculation and learn how code, variables and units connect.",
+      "learning_outcomes": [
+        "Run and edit a short program",
+        "Convert units and check an answer manually"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "prerequisite_knowledge": [
+        "Elementary arithmetic"
+      ],
+      "domains": [
+        "general engineering"
+      ],
+      "python_competencies": [
+        "print",
+        "variables",
+        "arithmetic"
+      ],
+      "estimated_minutes": {
+        "min": 120,
+        "max": 180
+      },
+      "industrial_relevance": "Unit conversion supports drawings, test sheets and supplier data.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {}
+    },
+    {
+      "id": "L1",
+      "title": "Python Fundamentals",
+      "description": "Turn a simple engineering equation into a readable calculation.",
+      "learning_outcomes": [
+        "Explain numeric inputs and outputs",
+        "Use a condition and a simple function after a worked calculation"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L0"
+      ],
+      "prerequisite_knowledge": [
+        "Force, area, length and temperature difference"
+      ],
+      "domains": [
+        "mechanics",
+        "materials",
+        "thermal engineering"
+      ],
+      "python_competencies": [
+        "numbers",
+        "strings",
+        "input",
+        "conditions",
+        "Boolean logic",
+        "functions"
+      ],
+      "estimated_minutes": {
+        "min": 240,
+        "max": 360
+      },
+      "industrial_relevance": "Small calculations support design checks and test preparation.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {}
+    },
+    {
+      "id": "L2",
+      "title": "Programming Logic",
+      "description": "Repeat engineering calculations and check whether inputs are meaningful.",
+      "learning_outcomes": [
+        "Tabulate several load cases",
+        "Validate inputs and explain rejected values"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L1"
+      ],
+      "prerequisite_knowledge": [
+        "Static equilibrium and rotational speed"
+      ],
+      "domains": [
+        "mechanics",
+        "machine design",
+        "manufacturing"
+      ],
+      "python_competencies": [
+        "loops",
+        "lists",
+        "dictionaries",
+        "function parameters",
+        "exceptions"
+      ],
+      "estimated_minutes": {
+        "min": 300,
+        "max": 420
+      },
+      "industrial_relevance": "Repeated calculations support load-case reviews and manufacturing estimates.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {}
+    },
+    {
+      "id": "L3",
+      "title": "Engineering Data Handling",
+      "description": "Read, inspect and clean documented measurements.",
+      "learning_outcomes": [
+        "Preserve raw data",
+        "Summarise and filter measurements with stated units"
+      ],
+      "difficulty": "beginner",
+      "prerequisites": [
+        "L2"
+      ],
+      "prerequisite_knowledge": [
+        "Measurements, tolerance and spread"
+      ],
+      "domains": [
+        "quality assurance",
+        "materials",
+        "mechanical testing"
+      ],
+      "python_competencies": [
+        "CSV",
+        "NumPy arrays",
+        "pandas",
+        "statistics",
+        "filtering"
+      ],
+      "estimated_minutes": {
+        "min": 300,
+        "max": 420
+      },
+      "industrial_relevance": "Inspection and laboratory teams organise measurements before drawing conclusions.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {}
+    },
+    {
+      "id": "L4",
+      "title": "Engineering Visualisation",
+      "description": "Use labelled plots to explain engineering behaviour.",
+      "learning_outcomes": [
+        "Choose axes and units",
+        "Interpret trends without overstating the evidence"
+      ],
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "L3"
+      ],
+      "prerequisite_knowledge": [
+        "Graph gradients and physical quantities"
+      ],
+      "domains": [
+        "mechanical testing",
+        "thermal engineering",
+        "mechanics"
+      ],
+      "python_competencies": [
+        "Matplotlib",
+        "line plots",
+        "scatter plots",
+        "annotations"
+      ],
+      "estimated_minutes": {
+        "min": 240,
+        "max": 360
+      },
+      "industrial_relevance": "Graphs help communicate test results and compare operating conditions.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {}
+    },
+    {
+      "id": "L5",
+      "title": "Intermediate Engineering Computation",
+      "description": "Apply elementary numerical methods and quantify their limitations.",
+      "learning_outcomes": [
+        "Validate numerical outputs independently",
+        "Discuss resolution, uncertainty and model range"
+      ],
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "L4"
+      ],
+      "prerequisite_knowledge": [
+        "Slopes, area under a graph and logarithms"
+      ],
+      "domains": [
+        "thermal engineering",
+        "fluid mechanics",
+        "materials",
+        "fatigue"
+      ],
+      "python_competencies": [
+        "integration",
+        "finite differences",
+        "interpolation",
+        "curve fitting",
+        "grid search",
+        "uncertainty"
+      ],
+      "estimated_minutes": {
+        "min": 360,
+        "max": 480
+      },
+      "industrial_relevance": "Numerical methods support experimental analysis and preliminary engineering comparisons.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {}
+    },
+    {
+      "id": "L6",
+      "title": "Capstone Project-Based Learning",
+      "description": "Combine the earlier skills in a reproducible engineering investigation.",
+      "learning_outcomes": [
+        "Define and justify a model",
+        "Deliver code, evidence, interpretation and reflection"
+      ],
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "L5"
+      ],
+      "prerequisite_knowledge": [
+        "Relevant engineering model from the selected track"
+      ],
+      "domains": [
+        "manufacturing",
+        "mechanical testing",
+        "mechanics",
+        "materials",
+        "thermal engineering",
+        "fluid mechanics",
+        "machine design",
+        "fatigue"
+      ],
+      "python_competencies": [
+        "modular code",
+        "data pipelines",
+        "validation",
+        "technical reporting"
+      ],
+      "estimated_minutes": {
+        "min": 480,
+        "max": 720
+      },
+      "industrial_relevance": "A documented workflow supports traceable technical decisions and review.",
+      "status": "planned",
+      "content_refs": {},
+      "reviews": {}
+    }
+  ]
+}
